@@ -59,7 +59,7 @@ export default function About() {
   ];
 
   const stats = [
-    { value: '500', suffix: '+', label: 'Happy Customers' },
+    { value: '3000', suffix: '+', label: 'Happy Customers' },
     { value: '10', suffix: '+', label: 'Professional Services' },
     { value: '5', suffix: '+', label: 'Years Experience' },
     { value: '100', suffix: '%', label: 'Customer Satisfaction' },
@@ -85,7 +85,7 @@ export default function About() {
             <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
               <img
                 src="/images/about_us_cleaners.png"
-                alt="PVP Professional Services Team"
+                alt="PVP A TO Z SERVICES Team"
                 className="w-full h-auto object-cover transform hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-secondary/80 to-transparent opacity-40" />
@@ -113,13 +113,13 @@ export default function About() {
                 Who We Are
               </span>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-secondary tracking-tight">
-                About PVP Professional Services
+                About PVP A TO Z SERVICES
               </h2>
               <div className="h-1 w-20 bg-primary mt-3 rounded-full" />
             </div>
 
             <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
-              PVP Professional Services provides trusted and professional cleaning and maintenance solutions
+              PVP A TO Z SERVICES provides trusted and professional cleaning and maintenance solutions
               for homes, offices, apartments, and commercial spaces. We focus on quality, safety, and
               customer satisfaction while delivering quick and reliable services.
             </p>

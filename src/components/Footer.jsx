@@ -35,7 +35,7 @@ export default function Footer() {
               </div>
               <div className="flex flex-col">
                 <span className="text-white font-bold text-lg tracking-wide leading-tight">
-                  Professional
+                  A TO Z
                 </span>
                 <span className="text-primary text-xs font-semibold uppercase tracking-widest leading-none">
                   Services
@@ -136,9 +136,9 @@ export default function Footer() {
 
         {/* Footer Bottom */}
         <div className="pt-8 border-t border-white/5 text-center flex flex-col sm:flex-row items-center justify-between text-xs sm:text-sm text-gray-400">
-          <p>&copy; 2026 PVP Professional Services. All Rights Reserved.</p>
+          <p>&copy; 2026 PVP A TO Z SERVICES. All Rights Reserved.</p>
           <p className="mt-2 sm:mt-0">
-            Designed for PVP Professional Services, Hyderabad
+            Designed for PVP A TO Z SERVICES, Hyderabad
           </p>
         </div>
 

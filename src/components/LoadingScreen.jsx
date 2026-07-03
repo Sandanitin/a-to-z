@@ -46,7 +46,7 @@ export default function LoadingScreen() {
               transition={{ delay: 0.4 }}
               className="mt-8 text-xl font-bold text-white tracking-widest uppercase"
             >
-              PVP Professional Services
+              PVP A TO Z SERVICES
             </motion.h1>
 
             <motion.div

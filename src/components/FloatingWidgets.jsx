@@ -28,7 +28,7 @@ export default function FloatingWidgets() {
     <div className="fixed bottom-6 right-6 z-50 flex flex-col space-y-3">
       {/* WhatsApp Button */}
       <motion.a
-        href="https://wa.me/919493709757?text=Hello%20PVP%20Professional%20Services,%20I%20would%20like%20to%20book%20a%20service."
+        href="https://wa.me/919493709757?text=Hello%20PVP%20A%20TO%20Z%20SERVICES,%20I%20would%20like%20to%20book%20a%20service."
         target="_blank"
         rel="noreferrer"
         whileHover={{ scale: 1.1 }}

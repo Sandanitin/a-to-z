@@ -47,7 +47,7 @@ export default function Navbar() {
                   </div>
                   <div className="flex flex-col">
                     <span className="text-white font-bold text-lg tracking-wide leading-tight">
-                      Professional
+                      A TO Z
                     </span>
                     <span className="text-primary text-xs font-semibold uppercase tracking-widest leading-none">
                       Services

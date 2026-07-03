@@ -25,7 +25,7 @@ export default function Testimonials() {
       name: 'Vikram Malhotra',
       role: 'Office Manager, Hitech City',
       rating: 5,
-      comment: 'PVP Professional Services handles our daily office disinfection and deep cleaning. Their crew is disciplined, polite, and very detailed-oriented.',
+      comment: 'PVP A TO Z SERVICES handles our daily office disinfection and deep cleaning. Their crew is disciplined, polite, and very detailed-oriented.',
     },
     {
       name: 'Anitha Rao',
