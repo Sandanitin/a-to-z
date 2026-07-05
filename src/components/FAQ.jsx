@@ -12,11 +12,11 @@ export default function FAQ() {
     },
     {
       question: 'Do you provide same-day service?',
-      answer: 'Yes! Subject to the availability of our professional crews in your area, we provide same-day urgent services for deep cleaning, sanitization, and pest control in Hyderabad. Contact us early in the morning to book same-day slots.',
+      answer: 'Yes! Subject to the availability of our professional crews in your area, we provide same-day urgent services for deep cleaning, sanitization, and pest control in Visakhapatnam. Contact us early in the morning to book same-day slots.',
     },
     {
       question: 'Which areas do you serve?',
-      answer: 'We provide our premium cleaning and maintenance services across all major residential and commercial areas of Hyderabad, Telangana, including Hitech City, Gachibowli, Madhapur, Kondapur, Jubilee Hills, Banjara Hills, Kukatpally, and more.',
+      answer: 'We provide our premium cleaning and maintenance services across all major residential and commercial areas of Visakhapatnam, Andhra Pradesh, including Madhurawada, PM Palem, MVP Colony, Gajuwaka, Seethammadhara, Rushikonda, and more.',
     },
     {
       question: 'Are chemicals safe?',

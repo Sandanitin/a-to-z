@@ -11,37 +11,37 @@ export default function Testimonials() {
   const reviews = [
     {
       name: 'Ramesh Kumar',
-      role: 'Homeowner, Madhapur',
+      role: 'Homeowner, Madhurawada',
       rating: 5,
       comment: 'Excellent service. Very professional team. They cleaned every nook and corner of my house thoroughly. The pest control service was highly effective!',
     },
     {
       name: 'Sneha Reddy',
-      role: 'Apartment Owner, Gachibowli',
+      role: 'Apartment Owner, PM Palem',
       rating: 5,
       comment: 'I booked the bathroom deep cleaning and glass cleaning. The workers arrived on time and did an outstanding job. The fittings look brand new.',
     },
     {
       name: 'Vikram Malhotra',
-      role: 'Office Manager, Hitech City',
+      role: 'Office Manager, MVP Colony',
       rating: 5,
       comment: 'PVP A TO Z SERVICES handles our daily office disinfection and deep cleaning. Their crew is disciplined, polite, and very detailed-oriented.',
     },
     {
       name: 'Anitha Rao',
-      role: 'Villa Resident, Jubilee Hills',
+      role: 'Villa Resident, Rushikonda',
       rating: 5,
       comment: 'Highly impressed with their water tank cleaning and sanitization. They used multi-stage scrubbing and vacuuming. Highly recommended for premium service!',
     },
     {
       name: 'Karan Sharma',
-      role: 'Restaurateur, Banjara Hills',
+      role: 'Restaurateur, Gajuwaka',
       rating: 5,
       comment: 'We had a severe cockroach issue in our kitchen. PVP did an intensive pest control treatment. We haven\'t seen a single bug since then. Fantastic!',
     },
     {
       name: 'Divya Nair',
-      role: 'Flat Owner, Kondapur',
+      role: 'Flat Owner, Seethammadhara',
       rating: 5,
       comment: 'Professional staff and excellent response time. They handled the painting and deep cleaning work for my new apartment flawlessly. Truly reliable.',
     },

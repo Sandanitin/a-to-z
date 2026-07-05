@@ -43,7 +43,7 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-xs sm:text-sm text-gray-400 leading-relaxed">
-              Hyderabad&apos;s premier cleaning, pest control, and sanitization provider. Delivering pristine and germ-free surroundings for homes and businesses.
+              Visakhapatnam&apos;s premier cleaning, pest control, and sanitization provider. Delivering pristine and germ-free surroundings for homes and businesses.
             </p>
             {/* Social Links */}
             <div className="flex space-x-3 pt-2">
@@ -138,7 +138,7 @@ export default function Footer() {
         <div className="pt-8 border-t border-white/5 text-center flex flex-col sm:flex-row items-center justify-between text-xs sm:text-sm text-gray-400">
           <p>&copy; 2026 PVP A TO Z SERVICES. All Rights Reserved.</p>
           <p className="mt-2 sm:mt-0">
-            Designed for PVP A TO Z SERVICES, Hyderabad
+            Designed for PVP A TO Z SERVICES, Visakhapatnam
           </p>
         </div>
 

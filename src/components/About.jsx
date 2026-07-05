@@ -49,7 +49,7 @@ export default function About() {
     {
       icon: <HiOutlineLightBulb className="w-8 h-8 text-primary" />,
       title: 'Our Vision',
-      desc: 'To become the gold standard of professional facility management and disinfection services across Hyderabad.',
+      desc: 'To become the gold standard of professional facility management and disinfection services across Visakhapatnam.',
     },
     {
       icon: <HiOutlineSparkles className="w-8 h-8 text-primary" />,

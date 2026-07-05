@@ -103,14 +103,17 @@ export default function Services() {
         {/* Services Grid */}
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-8">
           {servicesList.map((service, index) => (
-            <motion.div
+            <motion.a
               key={index}
+              href={`https://wa.me/919493709757?text=Hello%20PVP%20A%20TO%20Z%20SERVICES,%20I%20would%20like%20to%20inquire%20about%20the%20${encodeURIComponent(service.title)}%20service.`}
+              target="_blank"
+              rel="noreferrer"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.05 }}
               whileHover={{ y: -8 }}
-              className="bg-white rounded-xl sm:rounded-2xl overflow-hidden shadow-premium hover:shadow-premium-hover border border-gray-100 transition-all duration-300 flex flex-col h-full group"
+              className="bg-white rounded-xl sm:rounded-2xl overflow-hidden shadow-premium hover:shadow-premium-hover border border-gray-100 transition-all duration-300 flex flex-col h-full group cursor-pointer decoration-transparent"
             >
               {/* Image Container with Zoom */}
               <div className="relative h-28 sm:h-48 overflow-hidden">
@@ -137,16 +140,15 @@ export default function Services() {
                   </p>
                 </div>
                 <div className="pt-1 sm:pt-2">
-                  <a
-                    href="#contact"
-                    className="text-xs font-extrabold text-secondary hover:text-accent uppercase tracking-widest flex items-center space-x-1.5 transition-colors"
+                  <div
+                    className="text-xs font-extrabold text-secondary group-hover:text-accent uppercase tracking-widest flex items-center space-x-1.5 transition-colors"
                   >
                     <span>Inquire Now</span>
                     <span>&rarr;</span>
-                  </a>
+                  </div>
                 </div>
               </div>
-            </motion.div>
+            </motion.a>
           ))}
         </div>
       </div>
